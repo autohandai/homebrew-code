@@ -1,26 +1,26 @@
 class AutohandCode < Formula
   desc "Autonomous LLM-powered coding agent CLI"
   homepage "https://autohand.ai"
-  version "0.9.8"
+  version "0.9.9"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/autohandai/code-cli/releases/download/v0.9.8/autohand-macos-arm64.tar.gz"
-      sha256 "c1511411dda0e1d23c33142e483fb243d3cb59dfe8ab0f9da219ab854a7920b7"
+      url "https://github.com/autohandai/code-cli/releases/download/v0.9.9/autohand-macos-arm64.tar.gz"
+      sha256 "e873edb3a98f067365dbdc74fd0ee52a78e9b5cc7341ac6a76d9a71b95d74a4d"
     else
-      url "https://github.com/autohandai/code-cli/releases/download/v0.9.8/autohand-macos-x64.tar.gz"
-      sha256 "69ca6fad6bfa0a5e21db32ce4bd10ddacbc5b3c32d3345da33a6b1b4c36c8efa"
+      url "https://github.com/autohandai/code-cli/releases/download/v0.9.9/autohand-macos-x64.tar.gz"
+      sha256 "cdd5395a52eb043efcb2d325367c0f364c76f254ebb67148d22227770336d8e7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/autohandai/code-cli/releases/download/v0.9.8/autohand-linux-arm64.tar.gz"
-      sha256 "7f0d4069dd6f20e3c7dc0431ffc53d97d4750eeb618a6ec0d18c4281c26f4bfe"
+      url "https://github.com/autohandai/code-cli/releases/download/v0.9.9/autohand-linux-arm64.tar.gz"
+      sha256 "3fb41af063007b7f8ff4fd947051631c8c5089a8b931e99b40c07c56a1d4ba19"
     else
-      url "https://github.com/autohandai/code-cli/releases/download/v0.9.8/autohand-linux-x64.tar.gz"
-      sha256 "753ef5bd44953f1b1958b8d54aed4728ceb3318fb4de19ce9e3035b49252168d"
+      url "https://github.com/autohandai/code-cli/releases/download/v0.9.9/autohand-linux-x64.tar.gz"
+      sha256 "852ef7decae6405ae2139d04eb82649aab798145644b0136f7eeb958cd791775"
     end
   end
 
